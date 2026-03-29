@@ -1,0 +1,79 @@
+Information We Collect
+
+Our app does not collect any personally identifiable information directly.
+
+However, we use third-party services that may collect information used to identify you.
+
+These include:
+
+Google AdMob (for displaying ads)
+
+Unity Technologies (game engine and analytics)
+
+The information collected by these services may include:
+
+Device identifiers (such as Advertising ID)
+
+IP address
+
+Device type and operating system
+
+Approximate location
+
+App usage data
+
+Crash and performance data
+
+How We Use Information
+
+The collected information is used to:
+
+Display ads
+
+Improve app performance and stability
+
+Analyze app usage
+
+Fix crashes and bugs
+
+Third-Party Services
+
+Our app uses third-party services that may collect information.
+
+Privacy policies of third-party services we use:
+
+Google AdMob
+https://policies.google.com/privacy
+
+Unity Technologies
+https://unity.com/legal/privacy-policy
+
+Advertising
+
+This app shows advertisements provided by Google AdMob.
+AdMob may use cookies or device identifiers to serve personalized or non-personalized ads.
+
+Users can opt out of personalized ads by adjusting their device settings.
+
+Children’s Privacy
+
+Our app is not specifically directed at children under the age of 13.
+
+We do not knowingly collect personal information from children.
+If you believe that your child has provided personal information, please contact us and we will delete it.
+
+Data Security
+
+We value your trust and strive to use commercially acceptable means of protecting information.
+However, no method of transmission over the internet is 100% secure.
+
+Changes to This Policy
+
+We may update this Privacy Policy from time to time.
+You are advised to review this page periodically for changes.
+
+Contact Us
+
+If you have any questions about this Privacy Policy, you can contact us at:
+
+Email: sherykumar25@gmail.com
